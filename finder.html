@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monster finder · World Myth Atlas</title>
+<meta name="description" content="Tick the signs, find the creature: an interactive bestiary of ghosts, demons, vampires, werewolves, shapeshifters, spirits and monsters from world folklore, with their origins and traditional weaknesses.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="google-adsense-account" content="ca-pub-4542412548451450">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4542412548451450" crossorigin="anonymous"></script>
+</head>
+<body data-page="finder">
+<main>
+  <section class="hero">
+    <p class="kicker">Interactive · Bestiary</p>
+    <h1>Monster <span class="grad">finder</span></h1>
+    <p class="lead">Something strange in town? Tick the signs you've noticed and the finder ranks the creatures from folklore that fit best, with where each legend comes from and how the old stories say to stop it. Just for fun: these are legends, not real dangers.</p>
+  </section>
+  <div class="mf">
+    <aside class="mf-signs" id="msigns" aria-label="Signs"></aside>
+    <section class="mf-out">
+      <div class="mf-bar">
+        <input type="search" id="mq" placeholder="Search the bestiary by name or origin…" aria-label="Search the bestiary">
+        <label class="chk"><input type="checkbox" id="mtv"> Only creatures seen in <i>Supernatural</i></label>
+        <button type="button" class="btn" id="mclear">Clear signs</button>
+      </div>
+      <p class="mf-status" id="mstatus"></p>
+      <div class="mf-list" id="mlist"></div>
+    </section>
+  </div>
+  <p class="muted" style="font-size:12.5px;margin-top:18px">The bestiary is written from widely known folklore and myth; signs and weaknesses vary between tellings. "Seen in Supernatural" marks creatures from folklore that appear in that TV series; this site is not connected to the show. For hundreds more beings, see <a href="browse.html?kind=creature">mythical creatures</a>, <a href="browse.html?kind=spirit">spirits and demons</a> and <a href="browse.html?kind=race">fantasy races</a>.</p>
+</main>
+<script src="data-index.js"></script>
+<script src="data-bestiary.js"></script>
+<script src="common.js"></script>
+<script src="lang.js"></script>
+<script>
+(function () {
+  "use strict";
+  const { esc } = MA, $ = s => document.querySelector(s), S = window.SIGNS || {}, B = (window.BESTIARY || []).map((b, i) => ({ i, n: b[0], o: b[1], s: b[2].split(" "), w: b[3], wiki: b[4], tv: b[5] }));
+  const LABEL = {}; Object.values(S).forEach(g => Object.assign(LABEL, g));
+  const on = new Set(); let open = -1;
+  $("#msigns").innerHTML = Object.entries(S).map(([g, L]) => `<details open><summary>${esc(g)}</summary><div>${Object.entries(L).map(([k, t]) => `<button type="button" data-s="${k}">${esc(t)}</button>`).join("")}</div></details>`).join("");
+  function render() {
+    const q = $("#mq").value.trim().toLowerCase(), tv = $("#mtv").checked;
+    let L = B.filter(b => (!tv || b.tv) && (!q || (b.n + " " + b.o).toLowerCase().includes(q)));
+    if (on.size) {
+      L = L.map(b => ({ b, hit: b.s.filter(s => on.has(s)).length })).filter(r => r.hit).map(r => ({ ...r, score: Math.round(100 * r.hit / on.size * (0.75 + 0.25 * r.hit / r.b.s.length)) })).sort((a, b) => b.score - a.score || b.hit - a.hit);
+      $("#mstatus").innerHTML = L.length ? `<b>${L.length}</b> possible creature${L.length > 1 ? "s" : ""} for ${on.size} sign${on.size > 1 ? "s" : ""}. Best match first.` : "Nothing in the bestiary fits all of that. Try removing a sign.";
+    } else { L = L.sort((a, b) => a.n.localeCompare(b.n)).map(b => ({ b, hit: 0, score: 0 })); $("#mstatus").innerHTML = `Tick signs on the left to narrow it down, or browse all <b>${L.length}</b> creatures A to Z.`; }
+    $("#mlist").innerHTML = L.map(({ b, score }) => `<article class="mf-card${b.i === open ? " open" : ""}" data-i="${b.i}">
+      <div class="mf-top"><div><h3>${esc(b.n)}</h3><small>${esc(b.o)}</small></div>${b.tv ? `<span class="mf-tv" title="Appears in the TV series Supernatural">TV</span>` : ""}${on.size ? `<div class="mf-score"><b>${score}%</b><i style="width:${score}%"></i></div>` : ""}</div>
+      <div class="mf-chips">${b.s.map(s => `<span class="${on.has(s) ? "hit" : ""}">${esc(LABEL[s] || s)}</span>`).join("")}</div>
+      <p class="mf-weak"><b>In the old stories, it is stopped by:</b> ${esc(b.w)}</p>
+      <div class="mf-lore" id="lore${b.i}">${b.i === open ? "<p class='muted'>Loading the lore…</p>" : ""}</div>
+      <button type="button" class="mf-more">${b.i === open ? "Hide the lore" : "Read the lore"}</button></article>`).join("");
+    if (open >= 0) loadLore(open);
+  }
+  function loadLore(i) {
+    const b = B[i], el = $("#lore" + i); if (!el) return;
+    fetch("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(b.wiki.replace(/ /g, "_"))).then(r => r.ok ? r.json() : null).catch(() => null).then(s => {
+      const e = $("#lore" + i); if (!e) return;
+      e.innerHTML = (s && s.thumbnail ? `<img src="${s.thumbnail.source}" alt="" referrerpolicy="no-referrer">` : "") + `<p>${esc(s && s.extract ? s.extract : "")}</p><a href="https://en.wikipedia.org/wiki/${encodeURIComponent(b.wiki.replace(/ /g, "_"))}" target="_blank" rel="noopener">Read the full article →</a>`; });
+  }
+  $("#msigns").addEventListener("click", e => { const b = e.target.closest("button[data-s]"); if (!b) return; const s = b.dataset.s; on.has(s) ? on.delete(s) : on.add(s); b.classList.toggle("on", on.has(s)); open = -1; render(); });
+  $("#mlist").addEventListener("click", e => { const b = e.target.closest(".mf-more"); if (!b) return; const i = +b.closest(".mf-card").dataset.i; open = open === i ? -1 : i; render(); });
+  $("#mq").addEventListener("input", render); $("#mtv").addEventListener("change", render);
+  $("#mclear").onclick = () => { on.clear(); document.querySelectorAll("#msigns button").forEach(b => b.classList.remove("on")); open = -1; render(); };
+  render();
+})();
+</script>
+<script src="chat.js" data-site="World Myth Atlas" defer></script>
+<script src="atlas-links.js" data-site="myth" defer></script>
+</body>
+</html>
