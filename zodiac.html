@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zodiac signs · World Myth Atlas</title>
+<meta name="description" content="Find your Western and Chinese zodiac signs from your birthday, and read the myths behind the twelve signs and twelve animals.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="google-adsense-account" content="ca-pub-4542412548451450">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4542412548451450" crossorigin="anonymous"></script>
+</head>
+<body data-page="zodiac">
+<main>
+  <section class="hero">
+    <p class="kicker">Interactive</p>
+    <h1>The <span class="grad">zodiac</span></h1>
+    <p class="lead">For thousands of years people have named the stars and the years after animals and heroes. Enter a birthday to find its Western and Chinese signs, then click any sign for the myth behind it. Astrology is a cultural tradition, not a science: it cannot predict personality or the future.</p>
+  </section>
+  <div class="zd-find"><label>Birthday <input type="date" id="zdate" value="2000-01-01"></label><div class="zd-result" id="zres"></div></div>
+  <h2>Western zodiac</h2>
+  <div class="zd-grid" id="zwest"></div>
+  <h2>Chinese zodiac</h2>
+  <p class="muted" style="margin-top:-4px">The Chinese year begins at the Lunar New Year (between 21 January and 20 February), so people born in January or early February may belong to the previous year's animal.</p>
+  <div class="zd-grid" id="zchina"></div>
+  <div class="dt-panel" id="zpanel" hidden></div>
+</main>
+<script src="data-index.js"></script>
+<script src="common.js"></script>
+<script src="lang.js"></script>
+<script>
+(function () {
+  "use strict";
+  const { esc } = MA, $ = s => document.querySelector(s);
+  // [name, symbol, from (month, day), to, element, ruling planet, myth, Wikipedia title]
+  const W = [["Aries", "♈", [3, 21], [4, 19], "Fire", "Mars", "The ram with the Golden Fleece that carried Phrixus to safety.", "Aries (astrology)"],
+    ["Taurus", "♉", [4, 20], [5, 20], "Earth", "Venus", "Zeus, who became a white bull to carry away Europa.", "Taurus (astrology)"],
+    ["Gemini", "♊", [5, 21], [6, 20], "Air", "Mercury", "The twins Castor and Pollux, placed among the stars together.", "Gemini (astrology)"],
+    ["Cancer", "♋", [6, 21], [7, 22], "Water", "Moon", "The crab Hera sent to bite Heracles as he fought the Hydra.", "Cancer (astrology)"],
+    ["Leo", "♌", [7, 23], [8, 22], "Fire", "Sun", "The Nemean lion, killed by Heracles in his first labour.", "Leo (astrology)"],
+    ["Virgo", "♍", [8, 23], [9, 22], "Earth", "Mercury", "Astraea, goddess of justice and the last immortal to leave the Earth.", "Virgo (astrology)"],
+    ["Libra", "♎", [9, 23], [10, 22], "Air", "Venus", "The scales of justice held by Astraea.", "Libra (astrology)"],
+    ["Scorpio", "♏", [10, 23], [11, 21], "Water", "Mars", "The scorpion that killed the hunter Orion.", "Scorpio (astrology)"],
+    ["Sagittarius", "♐", [11, 22], [12, 21], "Fire", "Jupiter", "A centaur archer, often said to be the wise Chiron.", "Sagittarius (astrology)"],
+    ["Capricorn", "♑", [12, 22], [1, 19], "Earth", "Saturn", "The sea-goat, linked to the god Pan and the goat Amalthea who nursed Zeus.", "Capricorn (astrology)"],
+    ["Aquarius", "♒", [1, 20], [2, 18], "Air", "Saturn", "Ganymede, the youth who became cup-bearer to the gods.", "Aquarius (astrology)"],
+    ["Pisces", "♓", [2, 19], [3, 20], "Water", "Jupiter", "Aphrodite and Eros, who turned into fish to escape the monster Typhon.", "Pisces (astrology)"]];
+  // the twelve animals, in order from the Rat; and the story of the Great Race that set the order
+  const C = [["Rat", "🐀"], ["Ox", "🐂"], ["Tiger", "🐅"], ["Rabbit", "🐇"], ["Dragon", "🐉"], ["Snake", "🐍"], ["Horse", "🐎"], ["Goat", "🐐"], ["Monkey", "🐒"], ["Rooster", "🐓"], ["Dog", "🐕"], ["Pig", "🐖"]];
+  const EL = ["Wood", "Wood", "Fire", "Fire", "Earth", "Earth", "Metal", "Metal", "Water", "Water"];
+  const inSign = (m, d, s) => { const [fm, fd] = s[2], [tm, td] = s[3]; return fm <= tm ? (m > fm || (m === fm && d >= fd)) && (m < tm || (m === tm && d <= td)) : (m > fm || (m === fm && d >= fd)) || (m < tm || (m === tm && d <= td)); };
+  const fmtD = ([m, d]) => new Date(2000, m - 1, d).toLocaleDateString("en", { day: "numeric", month: "short" });
+  $("#zwest").innerHTML = W.map((s, i) => `<div class="zd" data-w="${i}" tabindex="0" role="button"><span class="el">${s[4]}</span><div class="sym">${s[1]}</div><h3>${s[0]}</h3><small>${fmtD(s[2])} – ${fmtD(s[3])}</small><small>Ruled by ${s[5]}</small></div>`).join("");
+  $("#zchina").innerHTML = C.map((a, i) => { const ys = []; for (let y = 1924 + i; y <= 2031; y += 12) ys.push(y); return `<div class="zd" data-c="${i}" tabindex="0" role="button"><div class="sym">${a[1]}</div><h3>${a[0]}</h3><small>${ys.slice(-5).join(", ")}</small></div>`; }).join("");
+  function show(title, html, wiki) {
+    const p = $("#zpanel"); p.hidden = false; p.innerHTML = `<h2>${title}</h2>${html}<p id="zx" class="muted">Loading the story…</p><a href="https://en.wikipedia.org/wiki/${encodeURIComponent(wiki.replace(/ /g, "_"))}" target="_blank" rel="noopener">Read more on Wikipedia →</a>`;
+    fetch("https://en.wikipedia.org/api/rest_v1/page/summary/" + encodeURIComponent(wiki.replace(/ /g, "_"))).then(r => r.ok ? r.json() : null).catch(() => null).then(s => { const el = $("#zx"); if (el) { el.classList.remove("muted"); el.textContent = s && s.extract ? s.extract : ""; } });
+    p.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+  document.addEventListener("click", e => {
+    const w = e.target.closest("[data-w]"), c = e.target.closest("[data-c]");
+    if (w) { const s = W[+w.dataset.w]; show(`${s[1]} ${s[0]}`, `<p><b>${fmtD(s[2])} – ${fmtD(s[3])}</b> · ${s[4]} sign · ruled by ${s[5]}</p><p><b>The myth:</b> ${esc(s[6])}</p>`, s[7]); }
+    if (c) { const a = C[+c.dataset.c]; show(`${a[1]} ${a[0]}`, `<p>The ${a[0].toLowerCase()} is number ${+c.dataset.c + 1} of the twelve animals. Legend says the Jade Emperor held a Great Race across a river, and the animals' order in the zodiac is the order they finished.</p>`, a[0] + " (zodiac)"); }
+  });
+  function find() {
+    const v = $("#zdate").value; if (!v) return; const [y, m, d] = v.split("-").map(Number);
+    const s = W.find(z => inSign(m, d, z)), ci = ((y - 4) % 12 + 12) % 12, el = EL[((y - 4) % 10 + 10) % 10];
+    document.querySelectorAll(".zd").forEach(z => z.classList.toggle("on", (z.dataset.w !== undefined && W[+z.dataset.w] === s) || (z.dataset.c !== undefined && +z.dataset.c === ci)));
+    $("#zres").innerHTML = `Western sign: <b>${s[1]} ${s[0]}</b> · Chinese year: <b>${C[ci][1]} ${el} ${C[ci][0]}</b>${m <= 2 ? " <small class='muted'>(or the year before, if born before the Lunar New Year)</small>" : ""}`;
+  }
+  $("#zdate").addEventListener("input", find); find();
+})();
+</script>
+<script src="chat.js" data-site="World Myth Atlas" defer></script>
+<script src="atlas-links.js" data-site="myth" defer></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pantheon explorer · World Myth Atlas</title>
+<meta name="description" content="Explore the gods of every mythology: Greek, Roman, Norse, Egyptian, Hindu and more, by what they rule over.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="google-adsense-account" content="ca-pub-4542412548451450">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4542412548451450" crossorigin="anonymous"></script>
+</head>
+<body data-page="pantheons">
+<main>
+  <section class="hero">
+    <p class="kicker">Interactive</p>
+    <h1>Pantheon <span class="grad">explorer</span></h1>
+    <p class="lead">Every culture told stories about its gods. Pick a mythology to meet its gods and goddesses, then filter them by what they rule over. Click a god for its story and family.</p>
+  </section>
+  <div class="pt-tabs" id="ptabs"><p class="muted">Loading…</p></div>
+  <div class="pt-dom" id="pdom"></div>
+  <p class="count" id="pcount"></p>
+  <div class="grid" id="pgrid"></div>
+  <p style="text-align:center;margin-top:18px"><button type="button" class="btn" id="pmore" hidden>Show more</button></p>
+  <p class="muted" style="font-size:12.5px;margin-top:16px">Gods and what they rule over come from Wikidata. Many gods belong to more than one tradition (Greek and Roman gods are often paired).</p>
+</main>
+<script src="data-index.js"></script>
+<script src="common.js"></script>
+<script src="lang.js"></script>
+<script>
+(function () {
+  "use strict";
+  const { card, esc, clean } = MA, $ = s => document.querySelector(s);
+  let gods = [], myth = "", dom = "", limit = 48, tally = {};
+  // "Greek deity" and the like (the god's type) count as that mythology
+  const CULT = "Greek|Roman|Norse|Egyptian|Hindu|Celtic|Irish|Welsh|Aztec|Maya|Mayan|Inca|Slavic|Japanese|Chinese|Mesopotamian|Sumerian|Babylonian|Etruscan|Germanic|Yoruba|Baltic|Lithuanian|Latvian|Finnish|Polynesian|Hawaiian|Māori|Canaanite|Hittite|Persian|Zoroastrian|Armenian|Georgian|Vedic|Buddhist|Shinto|Muisca|Arabian|Philippine|Korean|Vietnamese|Thai|Aboriginal";
+  const norm = m => m.replace(new RegExp("^(" + CULT + ") (deity|god|goddess|deities)$", "i"), (a, n) => n.charAt(0).toUpperCase() + n.slice(1) + " mythology").replace(/^ancient (Greek|Roman) religion$/i, "$1 mythology").replace(/^religion of ancient Egypt$/i, "Egyptian mythology");
+  const myths = x => [...new Set(clean(x[9]).split("|").filter(Boolean).map(norm))], doms = x => clean(x[10]).split("|").filter(Boolean);
+  function render() {
+    const L = gods.filter(x => !myth || myths(x).includes(myth));
+    const dt = {}; L.forEach(x => doms(x).forEach(d => dt[d] = (dt[d] || 0) + 1));
+    $("#pdom").innerHTML = Object.keys(dt).length ? `<button type="button" data-d="" class="${dom ? "" : "on"}">All</button>` + Object.entries(dt).sort((a, b) => b[1] - a[1]).slice(0, 30).map(([d, n]) => `<button type="button" data-d="${esc(d)}" class="${d === dom ? "on" : ""}">${esc(d)} ${n}</button>`).join("") : "";
+    const M = L.filter(x => !dom || doms(x).includes(dom));
+    $("#pcount").textContent = `${M.length.toLocaleString("en")} gods and goddesses` + (myth ? ` in ${myth}` : "") + (dom ? ` who rule over ${dom}` : "");
+    $("#pgrid").innerHTML = M.slice(0, limit).map(x => card("god", x)).join("") || "<p class='muted'>None recorded.</p>";
+    $("#pmore").hidden = M.length <= limit;
+  }
+  $("#ptabs").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; myth = b.dataset.m; dom = ""; limit = 48; document.querySelectorAll("#ptabs button").forEach(x => x.classList.toggle("on", x === b)); render(); });
+  $("#pdom").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; dom = b.dataset.d; limit = 48; render(); });
+  $("#pmore").onclick = () => { limit += 48; render(); };
+  MA.loadKind("god").then(() => {
+    gods = (EDU.god || []).slice(); gods.forEach(x => myths(x).forEach(m => tally[m] = (tally[m] || 0) + 1));
+    const top = Object.entries(tally).filter(([m]) => /(mythology|religion|paganism|pantheon)$/i.test(m) && !/ in /i.test(m)).sort((a, b) => b[1] - a[1]).slice(0, 16);
+    myth = (top[0] || [""])[0];
+    $("#ptabs").innerHTML = `<button type="button" data-m="">All mythologies <small>${gods.length}</small></button>` + top.map(([m, n], i) => `<button type="button" data-m="${esc(m)}" class="${i === 0 ? "on" : ""}">${esc(m)} <small>${n}</small></button>`).join("");
+    render();
+  });
+})();
+</script>
+<script src="chat.js" data-site="World Myth Atlas" defer></script>
+<script src="atlas-links.js" data-site="myth" defer></script>
+</body>
+</html>
