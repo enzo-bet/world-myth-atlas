@@ -1,0 +1,47 @@
+Māshāʾallāh ibn Atharī (Persian: ماشاءالله ابن اثری یهودی; c. 740 – 815), known as Mashallah, was an 8th-century Persian Jewish astrologer, astronomer, and mathematician. Originally from Khorasan, he lived in Basra (in present-day Iraq) during the reigns of the Abbasid caliphs al-Manṣūr and al-Ma’mūn, and was among those who introduced astrology and astronomy to Baghdad. The bibliographer ibn al-Nadim described Mashallah "as virtuous and in his time a leader in the science of jurisprudence, i.e. the science of judgments of the stars". Mashallah served as a court astrologer for the Abbasid caliphate and wrote works on astrology in Arabic. Some Latin translations survive.
+The Arabic phrase mā shā’ Allāh indicates a believer's acceptance of God's ordainment of good or ill fortune. His name is probably an Arabic rendering of the Hebrew Shiluh. Al-Nadim writes Mashallah's name as Mīshā ("Yithru" or "Jethro").
+The crater Messala on the Moon is named after Mashallah.
+
+
+== Biography ==
+As a young man Mashallah participated in the founding of Baghdad for Caliph al-Manṣūr in 762 by working with a group of astrologers led by Naubakht the Persian to pick an electional horoscope for the founding of the city, and building of an observatory.  As the attributed author of 21 works, predominantly on astrology, Mashallah's authority was established over the centuries in the Middle East, and later in the West, when horoscopic astrology was transmitted to Europe from the 12th century. His writings include both what would be recognized as traditional horary astrology, and an earlier type of astrology which casts consultation charts to divine the client's intention. The strong influence of Hermes Trismegistus and Dorotheus is evident in his work.
+
+
+== Philosophy ==
+Mashallah postulated a ten-orb universe, rather than the eight-orb model proposed by Aristotle, and the nine-orb version that was popular in his time. In all, Mashallah's planetary model ascribes 26 orbs to the universe, which account for the relative position and motion of the seven planets.
+
+Of the ten orbs, the first seven contain the planets, and the eighth contains the fixed stars.
+The ninth and tenth orbs were called the Orb of Signs and the Great Orb, respectively. Both are starless and move with the diurnal motion, but the tenth orb moves in the plane of the celestial equator, while the ninth orb moves around poles that are inclined 24° with respect to the poles of the tenth orb.
+The ninth is also divided into twelve parts, named after the zodiacal constellations seen beneath them in the eighth orb. The eighth and ninth orbs move around the same poles, but with different motions. The ninth orb moves with the daily motion, so that the 12 signs are static with respect to the equinoxes, while the eighth orb of the fixed stars moves 1° per century, so that the 12 zodiacal constellations are mobile with respect to the equinoxes. The eighth and ninth orbs moving around the same poles also guarantees that the 12 stationary signs and the 12 mobile zodiacal constellations overlap.
+By describing the universe in such a manner, Mashallah was attempting to demonstrate the natural reality of the 12 signs, by stressing that the stars are located with respect to the signs, and that fundamental natural phenomena, such as the beginning of the seasons, changes of weather, and the passage of the months, take place in the sublunar domain, when the sun enters the signs of the ninth orb.
+Mashallah was an advocate of the idea that the conjunctions of Saturn and Jupiter dictate the timing of important events on Earth. These conjunctions, which occur about every two decades, take place in the same triplicity for about two centuries, and special significance is attached to a shift to another triplicity.
+
+
+== Works ==
+
+Mashallah's treatise De mercibus (On Prices) is the oldest known scientific work extant in Arabic, and the only work of his extant in its original Arabic.
+One of Mashallah's most popular works in the Middle Ages was a cosmological treatise. This comprehensive account of the cosmos along Aristotelian lines, covers many topics important to early cosmology. Postulating a ten-orb universe, it strays from traditional cosmology. Mashallah aimed at the lay reader and illustrated his main ideas with comprehensible diagrams. Two versions of the manuscript were printed: a short version De scientia motus orbis (27 chapters), and an expanded version De elementis et orbibus (40 chapters). The short version was translated by Gherardo Cremonese (Gerard of Cremona). Both were printed in Nuremberg, in 1504 and 1549, respectively. This work is commonly abbreviated to De orbe.
+
+
+=== Texts and translations ===
+On Conjunctions, Religions, and People was an astrological world history based on conjunctions of Jupiter and Saturn. A few fragments are extant as quotations by the Christian astrologer Ibn Hibinta.
+Liber Messahallaede revoltione liber annorum mundi, a work on revolutions, and De rebus eclipsium et de conjunctionibus planetarum in revolutionibus annorm mundi, a work on eclipses.
+Nativities, under its Arabic title Kitab al-Mawalid, has been partially translated into English from a Latin translation of the Arabic.
+On Reception is available in English from the Latin edition by Joachim Heller of Nuremberg in 1549.
+Other astronomical and astrological writings are quoted by Suter and Steinschneider. The Irish Astronomical Tract appears partly based on a medieval Latin version of Mashallah, two-thirds thereof being part paraphrase, part translation. The 12th-century scholar and astrologer Abraham ibn Ezra translated two of Mashallah's astrological treatises into Hebrew: She'elot and Ḳadrut. Eleven modern translations of Mashallah's astrological treatises have been translated out of Latin into English.
+
+
+De cogitatione
+Epistola de rebus eclipsium et conjunctionibus planetarum (distinct from De magnis conjunctionibus by Abu Ma'shar al-Balkhi; Latin translation: John of Seville)
+De revolutionibus annorum mundi
+De significationibus planetarum in nativitate
+Liber receptioni
+Works of Sahl and Masha'allah, trans. Benjamin Dykes, Cazimi Press, Golden Valley, MN, 2008.
+Masha'Allah, On Reception, trans. Robert Hand, ARHAT Publications, Reston, VA, 1998.
+
+
+=== Source for Chaucer's Treatise on the Astrolabe (1391) ===
+Mashallah's treatise on the astrolabe, which was translated from Arabic into Latin as De Astrolabii Compositione et Ultilitate, is the first known of its kind. The source of Geoffrey Chaucer's Treatise on the Astrolabe (1391) in Middle English is not known, but most of his 'conclusions' can be traced to a Latin translation of Mashallah's work, Compositio et Operatio Astrolabii. Chaucer's description of the instrument expands upon Mashallah's version; that Chaucer used the treatise by Mashallah was recognised by the English scholar John Selden in 1613 and established for certain by the philologist Walter William Skeat.
+While Mark Harvey Liddell held that Chaucer drew on De Sphaera of John de Sacrobosco for the substantial part of his astronomical definitions and descriptions, the non-correspondence suggests his probable source was another compilation. Skeat's Treatise of the Astrolabe includes a collotype MS facsimile of the Latin version of the second part of Mashallah's work, which parallels Chaucer's. This is also found in Robert Gunther's Chaucer and Messahala on the Astrolabe.
+De elementis et orbibus was included in Gregor Reisch's Margarita phylosophica (ed. pr., Freiburg, 1503; Suter says the text is included in the Basel edition of 1583). Its contents primarily deal with the construction and usage of an astrolabe.
+In 1981, Paul Kunitzsch argued that the treatise on the astrolabe long attributed to Mashallah is in fact written by Ibn al-Saffar.

@@ -1,0 +1,81 @@
+There is evidence that, in addition to being a writing system, runes historically served purposes of magic. This is the case from the earliest epigraphic evidence of the Roman to the Germanic Iron Age, with non-linguistic inscriptions and the alu word. An erilaz appears to have been a person versed in runes, including their magic applications.
+In medieval sources, notably the Poetic Edda, the Sigrdrífumál mentions "victory runes" to be carved on a sword, "some on the grasp and some on the inlay, and name Tyr twice."
+In the early modern period and modern history, related folklore and superstition is recorded in the form of the Icelandic magical staves. In the early 20th century, Germanic mysticism coined new forms of "runic magic", some of which were continued or developed further by contemporary adherents of Germanic Neopaganism. Modern systems of runic divination are based on Hermeticism, classical occultism, and the I Ching.
+
+
+== Historical evidence ==
+
+
+=== Tacitus ===
+The Germanic peoples used various forms of divination and means of reading omens. Tacitus (Germania 10) gives a detailed account (98AD):
+
+They attach the highest importance to the taking of auspices and casting lots. Their usual procedure with the lot is simple. They cut off a branch from a nut-bearing tree and slice it into strips. These they mark with different signs and throw them at random onto a white cloth. Then the state's priest, if it is an official consultation, or the father of the family, in a private one, offers prayer to the gods and looking up towards heaven picks up three strips, one at a time, and, according to which sign they have previously been marked with, makes his interpretation. If the lots forbid an undertaking, there is no deliberation that day about the matter in question. If they allow it, further confirmation is required by taking auspices.
+The marks Tacitus describes (Latin "notae", meaning "marks" or "signs") are often speculated to be runes—the use of the Elder Futhark runic writing system is approximately contemporary to Tacitus' writing, such as the Hole Runestone dated to between 50 BC and 275 AD. However, Tacitus does not specify exactly whether the marks are runes, or some other system of marks.
+H. Mattingly's 1948 Penguin books translation of Germania, which translates "notae" as "rune", is thought to have popularized the notion that the Futhark was used specifically. This idea would later inspire 20th Century runic divination systems, with various English-language occult writers choosing to interpret them as such. Prof. Ralph W. V. Elliot's Runes (1959) also promoted the notion that the runes were used in this form of divination, providing some academic weight to the idea that the runes were primarily a magical system.
+
+
+=== Epigraphy ===
+
+ The Ansuz and Tiwaz runes in particular seem to have had magical significance in the early (Elder Futhark) period. The Sigrdrífumál instruction of "name Tyr twice" is reminiscent of the double or triple "stacked Tyr" bindrunes found e.g. on Seeland-II-C or the Lindholm amulet in the aaaaaaaazzznnn-b- muttt, sequence, which besides stacked Tyr involves multiple repetition of Ansuz, but also triple occurrence of Algiz and Naudiz.
+Many inscriptions also have apparently meaningless utterances interpreted as magical chants, such as tuwatuwa (Vadstena bracteate), aaduaaaliia (DR BR42) or g͡æg͡og͡æ (Undley bracteate), g͡ag͡ag͡a  (Kragehul I).
+Alu is a charm word appearing on numerous artifacts found in Central and Northern Europe dating from the Germanic Iron Age. The word is the most common of the early runic charm words and can appear either alone or as part of an apparent formula. The origin and meaning of the word are matters of dispute, though a general agreement exists among scholars that the word either represents amulet magic or is a metaphor (or metonym) for it.
+A few Viking Age rings with runic inscriptions of apparently magical nature were found, among them the Kingmoor Ring. The phrase "runes of power" is found on two runestones in Sweden, DR 357 from Stentoften and DR 360 from Björketorp. Runestones with curses include DR 81 in Skjern, DR 83 in Sønder Vinge, DR 209 in Glavendrup, DR 230 from Tryggevælde, DR 338 in Glemminge, and Vg 67 in Saleby.
+
+
+=== Medieval sources ===
+The most prolific source for runic magic in the Poetic Edda is the Sigrdrífumál, where the valkyrie Sigrdrífa (Brynhild) presents Sigurd with a memory-draught of ale that had been charmed with "gladness runes" (stanza 5):
+
+She goes on to give advice on the magical runes in seven further stanzas. In all instances, the runes are used for actual magic (apotropaic or ability-enhancing spells) rather than for divination:
+
+"victory runes" to be carved on the sword hilt (stanza 6, presumably referring to the t rune named for Tyr),
+ølrunar  "Ale-runes" (stanza 7, a protective spell against being bewitched by means of ale served by the host's wife; naudiz is to be marked on one's fingernails, and laukaz on the cup),
+biargrunar "birth-runes" (stanza 8, a spell to facilitate childbirth),
+brimrunar "wave-runes" (stanza 9, a spell for the protection of ships, with runes to be carved on the stem and on the rudder),
+limrunar "branch-runes" (stanza 10, a healing spell, the runes to be carved on trees "with boughs to the eastward bent"),
+malrunar "speech-runes" (stanza 11, the stanza is corrupt, but apparently referred to a spell to improve one's rhetorical ability at the thing),
+hugrunar "thought-runes" (stanza 12, the stanza is incomplete, but clearly discussed a spell to improve one's wit).
+The Poetic Edda also seems to corroborate the magical significance of the runes the Hávamál where Odin mentions runes in contexts of divination, of healing and of necromancy (trans. Bellows):
+
+In Hávamál, stanzas 139 onward, Odin speaks of the runes, challenging the listener if they know how to write, read, and use the runes. From stanzas 146 he boasts of eighteen spells which he knows.
+In chapter 38 of Snorri Sturluson's Ynglinga Saga, Granmar, the king of Södermanland, travels to the Temple at Uppsala for the seasonal blót. "There, the chips fell in a way that said that he would not live long" (Féll honum þá svo spánn sem hann mundi eigi lengi lifa).
+Another source is in the Vita Ansgari, the biography of Ansgar the Archbishop of Hamburg-Bremen, which was written by a monk named Rimbert. Rimbert details the custom of casting lots by the pagan Norse (chapters 26–30). The chips and the lots, however, can be explained respectively as a blótspánn (sacrificial chip) and a hlauttein (lot-twig), which according to Foote and Wilson, would be "marked, possibly with sacrificial blood, shaken and thrown down like dice, and their positive or negative significance then decided."
+Egils Saga features several incidents of runic magic. The most celebrated is the scene where Egil discovers (and destroys) a poisoned drink prepared for him, by cutting his hand and cutting runes on the drinking horn, and painting the runes with blood. While the motif of blood painted runes also appears in other examples of early Norse literature it is uncertain whether the practice of painting runes with blood is merely a literary invention or whether it had precedence in magical practice.
+
+
+== Modern systems ==
+
+
+=== Early modern ===
+In the 17th century, Hermeticist and Rosicrucian Johannes Bureus, having been inspired by visions, developed a Runic system based on the Kaballah and the Futhark which he called the Adulruna.
+
+
+=== Early 20th Century ===
+Between 1902 and 1908, Austrian occultist Guido von List developed a system of runic magic, which he detailed in Das Geheimnis der Runen (The Secret of the Runes). He described a system of 18 runes called the Armanen Futharkh, a modified form of the 16-rune Younger Futhark, in which he linked each rune to one of the eighteen spells Odin describes in Hávamál. These were employed for magical purposes in Germanic mysticism by authors such as Friedrich Bernhard Marby and Siegfried Adolf Kummer.
+In 1924, E. Tristan Kurtzahn published Die Runen als Heilszeichen und Schicksalose (The Runes as Signs of Salvation and Destiny), describing the Armanen runes and rituals for their use as a divination method. During the 1920s, Friedrich Marby developed "runic gymnastics" (Runengymnastik), also called Rune-Yoga.
+Following World War II, a reformed "pansophical" system was developed by Karl Spiesberger. In his 1954 book Runenmagie (Rune Magic), Spiesberger sought to distance the Armanen runes from their association with Aryanism and Nazi Germany. Runenmagie collated interpretations from German runologists, notably von List, Marby, Kummer, Kurtzahn, Herman Wirth, Rudolf John Gorsleben, Walther Blachetta, and Roland Dionys Jossè. He included such esoteric concepts as rune yoga (via Kummer) and accordances with other occult systems, such as astrology, tarot, and numerology.
+
+
+=== English language works ===
+Outside of German mysticism, the modern use of runic divination dates back at least as far as 1974, when British occultist Murry Hope published her system in The Fortune Tellers under the alias Athene Williams. Her method used 25 wooden tiles, each inscribed with one of the 24 runes of the Elder Futhark, plus one blank tile. According to Williams, there were other practitioners at this time who used the additional symbols of the Anglo-Saxon runes.
+Hope's system also included certain features familiar to tarot readers, such as inverted readings (though only for runes which were not rotationally symmetrical), readings better suited to romance (rather than strict adherence to the Rune Poems for meanings), and a clock-style spread using all 25 runes. The article in The Fortune Tellers primarily cited English-language research sources, showing little or no direct influence from the German systems. However, there were likely already other practitioners of runic divination in the UK at this time as part of a growing popularity of witchcraft; a reference to runic divination appeared in the 1971 Doctor Who serial The Dæmons.
+Several published divination systems throughout the 1970s drew either from Hope or Spiesberger's methods. Early appearances of the German-style 18-rune system appeared in Stephen Flowers' A Primer of Runic Magic and Michael Howard's The Runes and Other Magical Alphabets (1978). Carlyle A. Pushong's Rune Magic (1978) described both Hope and Spiesberger style systems, including tarot-style inverted readings but omitting the blank rune, and translating much of Spiesberger's Runenmagie practically verbatim. Rune Games (1982), drawing on Osborn's research on the Old English rune poem, used a largely original system of 29 Anglo-Saxon runes with eight blanks.
+In 1978, Hope personally introduced her system to American writer Ralph Blum, providing him with a set of 25 baked clay tiles and a list of rune meanings, though no formal divination method. Hope subsequently abandoned the runic system, providing Blum with all her notes on the topic, before emigrating to Canada on 5 November 1978.
+Blum's subsequent work The Book of Runes (1982) helped to popularize the 25-rune system. The book included a set of tiles, and was reprinted and revised numerous times, including a 10th anniversary edition in 1992 and a revised 25th anniversary edition in 2007. Blum would go on to publish several other books on the topic, including The Rune Cards: Sacred Play for Self Discovery (1989), The Healing Runes (1995), Rune Play: A Method of Self Counseling and a Year-Round Rune Casting Record Book (1996), The Serenity Runes: Five Keys to the Serenity Prayer, Ralph H. Blum's Little Book of Runic Wisdom (2002), and The Relationship Runes: A Compass for the Heart (2003).
+In 1984, Stephen Flowers published Futhark: A Handbook of Rune Magic, under the alias Edred Thorsson. Flowers' books featured a great deal of research into the German-language tradition and earlier historic sources, and followed his PhD dissertation Runes and Magic: Magical Formulaic Elements in the Elder Tradition. Futhark presents highly ritualized methods for rune work, and incorporates stadha, or standing poses, and galdr, singing or chanting. Subsequent books on the topic included Runelore: A Handbook of Esoteric Runology (1987), At The Well of Wyrd (1988) which was later reprinted under the title Runecaster’s Handbook: The Well of Wyrd, and Northern Magic: Rune Mysteries and Shamanism (2002).
+Later authors such as Diana L. Paxson and Freya Aswynn follow Blum (1989) in drawing a direct correlation between runic divination and tarot divination. They may discuss runes in the context of "spreads" and advocate the usage of "rune cards".
+
+
+=== Stephan Grundy ===
+In 1990, Stephan Grundy, a.k.a. Kveldulf Gundarsson, described runic magic as the active principle as opposed to passive interpretations based on runic divination. He held that runic magic is more active than the allegedly shamanic practice of seid practiced by the Seiðkona. Runic magic, he states, uses the runes to affect the world outside based on the archetypes they represent.
+Most of Gundarsson's runic magic entails being in possession of a physical entity that is engraved with any or all of the individual runes or "staves", so as to practically work with their energies. The individual runes are reddened with either blood, dyes, or paints. The act of possessing the stave in its final form serves the purpose of affecting the world of form with "the rune might" of that particular stave. After use, the staves are discarded or destroyed.
+Gundarsson holds that each rune has a certain sound to it, to be chanted or sung; the sound has in common the phonetic value by which it is represented. This act of singing or chanting is supposed to have more or less the same effect of using the staves in their physical form.
+
+
+=== Other ===
+Nigel Pennick proposes "Germanic Runic Astrology" in publications such as Runic Astrology: Starcraft and Timekeeping in the Northern Tradition (1995), ISBN 1-898307-45-8.
+Freya Aswynn has published interpretations of the runes based on her own meditations in Leaves of Yggdrasil: Runes, Gods, Magic, Feminine Mysteries, and Folklore Llewellyn Worldwide (1990), ISBN 0-87542-024-9 and Northern Mysteries and Magick: Runes, Gods & Feminine Powers (1998), Llewellyn Worldwide ISBN 1-56718-047-7.
+Adam Byrn Tritt, in Runic Divination in the Welsh Tradition (2011) presents a system based on a 10-stone set, including nine symbols which are unrelated to the historical runes, plus a blank stone, which represents the querent (inquirer).
+Diana L. Paxson deals with the subject of runic divination and the use of the runes in magical spell-casting in her book Taking Up The Runes: A Complete Guide To Using Runes In Spells, Rituals, Divination, And Magic (2005).
+Wendy Christine Duke in Spiral of Life (2008) presents a divination system based on organizing a set of 41 "revealed images" based on the runic letters.
+A. D. Mercer, Runen - The Wisdom of the Runes (2016) reintroduces the Armanen Runes.
+Saemarr þorsgoði (Peter Seymour) produced during the 1980s a tape recording "Runes" giving advice on the use and divination practice of runes, including theoretical Galdrar (chanting) of the rune names of the Elder Futhark for ritual use.
