@@ -1,0 +1,27 @@
+// Exact dates from Wikidata (CC0) for the atlas entries, month 10: [kind, Wikidata id, year, what happened]
+(window.DAYS = window.DAYS || {})["10"] = {
+"1001": [["folklorist",3114011,1914,"born"]],
+"1002": [["occultist",553124,1857,"born"]],
+"1003": [["occultist",240643,1804,"born"],["world",1810400,1982,"founded"]],
+"1004": [["folklorist",326499,1872,"died"]],
+"1005": [["folklorist",274266,1865,"born"],["folklorist",1327520,1916,"born"],["occultist",94040,1848,"born"],["occultist",271493,1955,"died"]],
+"1006": [["folklorist",2978364,1926,"died"],["occultist",186481,1931,"born"],["occultist",469087,1565,"born"]],
+"1007": [["folklorist",586227,1802,"born"],["folklorist",85868,1859,"born"]],
+"1008": [["folklorist",586227,1880,"died"],["folklorist",2375874,1936,"died"]],
+"1010": [["folklorist",8948,1932,"died"],["folklorist",70795,1885,"born"]],
+"1011": [["folklorist",1245071,1935,"born"]],
+"1012": [["folklorist",70682,1881,"born"],["occultist",172684,1875,"born"],["occultist",272053,1955,"born"]],
+"1015": [["folklorist",3194016,1980,"died"],["folklorist",5720643,1884,"died"]],
+"1017": [["folklorist",3525280,1789,"born"]],
+"1018": [["folklorist",12174004,1868,"born"]],
+"1019": [["occultist",335100,1936,"born"]],
+"1020": [["occultist",75797,1631,"died"]],
+"1021": [["folklorist",63078,1905,"died"],["folklorist",12174004,1904,"died"],["folklorist",712825,1803,"died"],["occultist",1035338,1658,"born"]],
+"1022": [["folklorist",351670,1935,"died"],["folklorist",897973,1885,"died"],["folklorist",4178467,1918,"born"]],
+"1023": [["folklorist",63078,1834,"born"]],
+"1024": [["occultist",36620,1601,"died"],["occultist",192315,1655,"died"],["occultist",728201,2016,"died"]],
+"1025": [["folklorist",25497556,1951,"born"],["folklorist",672301,1868,"born"],["occultist",472671,1916,"died"]],
+"1028": [["folklorist",60074,1900,"died"],["folklorist",2640945,1934,"died"],["folklorist",345156,1963,"died"],["occultist",272194,1998,"died"]],
+"1029": [["folklorist",12526385,1889,"born"],["occultist",26168,1997,"died"]],
+"1030": [["folklorist",128126,2009,"died"],["world",114985162,2022,"founded"]]
+};

@@ -1,0 +1,25 @@
+// Exact dates from Wikidata (CC0) for the atlas entries, month 02: [kind, Wikidata id, year, what happened]
+(window.DAYS = window.DAYS || {})["02"] = {
+"0202": [["god",713924,1130,"born"],["occultist",552684,1566,"born"]],
+"0203": [["folklorist",77015,1792,"born"]],
+"0204": [["folklorist",4349929,1973,"died"],["folklorist",3440329,1973,"died"],["occultist",334154,1615,"died"]],
+"0205": [["folklorist",333881,1925,"died"]],
+"0206": [["folklorist",1352158,1843,"born"]],
+"0207": [["folklorist",2659515,1804,"born"],["folklorist",1066045,1979,"died"]],
+"0208": [["occultist",274681,1810,"born"]],
+"0209": [["occultist",553128,1619,"died"]],
+"0210": [["folklorist",2500903,1938,"died"]],
+"0211": [["folklorist",568483,1890,"born"],["folklorist",2910129,1927,"died"],["occultist",740978,1617,"died"]],
+"0212": [["occultist",350708,1964,"died"],["occultist",61147,1788,"born"],["occultist",271493,1879,"born"]],
+"0214": [["folklorist",2382842,1897,"died"],["folklorist",373633,1873,"died"],["folklorist",384126,1824,"died"]],
+"0216": [["folklorist",363949,1927,"died"],["folklorist",720345,1867,"born"],["occultist",544314,1854,"born"],["occultist",3888733,1754,"died"]],
+"0217": [["folklorist",2735090,1917,"died"],["occultist",36330,1600,"died"]],
+"0219": [["folklorist",582476,1858,"born"],["occultist",262880,1596,"died"]],
+"0221": [["folklorist",1216039,1864,"born"],["occultist",464879,1878,"born"]],
+"0222": [["folklorist",195301,1814,"born"],["folklorist",919996,1864,"born"],["folklorist",64302,1912,"died"],["folklorist",2596188,1806,"born"],["folklorist",105457,1946,"died"],["occultist",740036,1950,"born"]],
+"0224": [["folklorist",6714,1786,"born"],["folklorist",8052691,1931,"died"]],
+"0225": [["folklorist",5065837,1881,"died"],["occultist",78484,1861,"born"],["occultist",77511,1670,"born"]],
+"0226": [["folklorist",64302,1835,"born"],["folklorist",1989914,1895,"died"]],
+"0227": [["occultist",158208,1784,"died"],["occultist",2464585,1851,"born"]],
+"0228": [["folklorist",11272940,1939,"born"],["occultist",676455,2009,"died"]]
+};

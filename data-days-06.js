@@ -1,0 +1,27 @@
+// Exact dates from Wikidata (CC0) for the atlas entries, month 06: [kind, Wikidata id, year, what happened]
+(window.DAYS = window.DAYS || {})["06"] = {
+"0602": [["occultist",312332,1743,"born"],["occultist",78614,1889,"born"]],
+"0603": [["folklorist",195301,1890,"died"]],
+"0605": [["occultist",458874,1966,"died"]],
+"0606": [["folklorist",1989914,1821,"born"],["occultist",1399544,1878,"born"]],
+"0607": [["folklorist",973276,1927,"born"]],
+"0608": [["occultist",14279,1625,"born"]],
+"0610": [["folklorist",349749,1895,"born"]],
+"0611": [["folklorist",3490610,1906,"died"],["occultist",53939,2024,"died"],["occultist",45838,1665,"died"]],
+"0613": [["folklorist",65559,1884,"died"],["occultist",350708,1884,"born"],["race",366957,1947,"born"]],
+"0614": [["folklorist",352004,1821,"born"],["folklorist",3920131,1903,"died"],["folklorist",2614083,1958,"born"],["occultist",1379164,1526,"born"],["occultist",2548030,1444,"born"]],
+"0615": [["occultist",290249,1881,"died"]],
+"0616": [["occultist",260575,1880,"born"]],
+"0617": [["folklorist",1373244,1942,"died"],["folklorist",70682,1963,"died"],["occultist",189552,1832,"born"]],
+"0618": [["occultist",1399544,1955,"died"]],
+"0619": [["folklorist",77428,1792,"born"]],
+"0621": [["folklorist",2659515,1860,"died"],["folklorist",4055527,1865,"died"]],
+"0622": [["folklorist",1131312,1897,"born"],["folklorist",65072,1874,"born"]],
+"0623": [["folklorist",311816,1846,"born"]],
+"0624": [["folklorist",2623476,1796,"born"]],
+"0626": [["folklorist",2586864,1926,"died"],["folklorist",720345,1937,"died"]],
+"0627": [["folklorist",2023785,1996,"died"],["occultist",60854,1654,"died"],["occultist",710019,1918,"died"]],
+"0628": [["hero",314075,1389,"died"],["occultist",225625,2013,"died"]],
+"0629": [["folklorist",2371917,1934,"died"]],
+"0630": [["folklorist",311816,1916,"died"],["occultist",561598,2002,"died"]]
+};
